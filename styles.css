@@ -1,0 +1,184 @@
+.web{
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url("imagenes/fondo.png");
+    background-size: 100% 100%;   /* 🔥 se estira en ancho y alto */
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+
+}
+
+.redes {    
+    display: flex;          /* pone los li en fila */
+    list-style: none;       /* saca los puntitos */
+    padding: 0;
+
+
+    background-color:  rgba(0, 30, 80, 0.5);
+    border-radius: 20px; /* redondea las esquinas */
+
+    justify-content: center; 
+    
+    color: white;   
+    font-size: 2vh;   
+    padding: 10px 0px;
+}
+
+.redes li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0px 20px;
+}
+
+.redes img {
+    width: 25px;
+    height: 25px;
+}
+
+.dis{
+    border-radius: 50%;
+}
+
+.linkX {
+    display: flex;
+    align-items: center;
+}
+
+
+
+.yo{
+    color: white;
+    font-size: 2vh;     
+    text-align: center;    
+}
+
+.yo p {
+    font-size: 3vh;    
+    margin: 1vh;           /* opcional: lo pega más al borde */
+}
+
+
+.yo p.dinero {
+    text-align: center;
+    margin: 1vh auto;
+}
+
+.yo h1.yoTitulo{
+    background-color: rgba(0, 30, 80, 0.5);
+    border-radius: 20px; /* redondea las esquinas */
+
+    display: inline-block;  
+    padding: 10px 20px;  
+}
+
+
+
+.canales ul{
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    gap: 15vh;
+    list-style: none
+}
+
+.canales p{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15vh;
+    color: white;   
+}
+
+.canales h2{
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    color: white;   
+    
+    background-color: rgba(0, 30, 80, 0.5);  
+    border-radius: 20px; /* redondea las esquinas */
+
+    display: inline-block;  
+    padding: 10px 20px;  
+}
+
+
+.canales img{  
+    width: 10vh;
+    height: 10vh;
+    border-radius: 50%;
+}
+
+.ejemplos {
+        background: linear-gradient(
+        to bottom,
+        rgba(0, 30, 80, 0.5),
+        rgba(54, 34, 34, 0)
+    );
+        border-radius: 20px 20px 0px 0px;
+        
+}
+
+.ejemplos h2{
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    color: white;     
+
+ /* redondea las esquinas */
+    padding: 10px 20px;  
+}
+
+
+.ejemplos ul{
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    gap: 15vh;
+    
+}
+
+.ejemplos li{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;   
+}
+
+
+
+.miniaturas ul{
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    gap: 15vh;
+    list-style: none
+}
+
+.miniaturas p{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15vh;
+    color: white;   
+}
+
+
+.miniaturas img{  
+    width: 25vh;
+    height: 15vh;
+}
+
+
+.miniT{
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    color: white;     
+    background-color: rgba(0, 30, 80, 0.5);
+    border-radius: 20px; /* redondea las esquinas */
+    padding: 10px 20px;  
+}
